@@ -18,26 +18,26 @@ Our grammar is defined by:
   - **PAUSE_G**
   - **NEWLINE**
 
----
 ## BNF Grammar
 
-S -> START<br>
-START -> TITLE<br>
-TITLE -> AUTHOR<br>
-TITLE -> BAR<br>
-AUTHOR -> BAR<br>
-BAR -> SOUND<br>
-SOUND -> SOUND<br>
-SOUND -> NOTE<br>
-SOUND -> CHORD<br>
-SOUND -> POWERCHORD<br>
-SOUND -> STRUMMING<br>
-SOUND ->SLIDEUP<br>
-SOUND -> SLIDEDOWN<br>
-SOUND ->HAMMER<br>
-SOUND -> PULLOFF<br>
-SOUND -> PAUSE<br>
-SOUND -> PAUSE_G<br>
-SOUND -> NEWLINE<br>
-<br>
+| START | -> | OUT|
+| ---- | ---- | ---- |
+| S | -> | START |
+| START | -> | TITLE |
+| TITLE | -> | AUTHOR |
+| TITLE | -> | BAR |
+| AUTHOR | -> | BAR |
+| BAR | -> | SOUND |
+| SOUND | -> | SOUND |
+| SOUND | -> | NOTE |
+| SOUND | -> | CHORD |
+| SOUND | -> | POWERCHORD |
+| SOUND | -> | STRUMMING |
+| SOUND | -> | SLIDEUP |
+| SOUND | -> | SLIDEDOWN |
+| SOUND | -> | HAMMER |
+| SOUND | -> | PULLOFF |
+| SOUND | -> | PAUSE |
+| SOUND | -> | PAUSE_G |
+| SOUND | -> | NEWLINE |
 ---
