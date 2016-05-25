@@ -13,16 +13,16 @@ Our grammar is defined by:
 - **AUTHOR** - Author of the song (field not mandatory);
 - **BAR** - Beat expressed in quarters (x/4);
 -  **SOUND** - Every possible sound that defines a song, can by any of the following:
-  - **NOTE**
-  - **CHORD**
-  - **POWERCHORD**
-  - **STRUMMING**
-  - **SLIDEUP**
-  - **SLIDEDOWN**
-  - **HAMMER**
-  - **PULLOFF**
-  - **PAUSE_G**
-  - **NEWLINE**
+  - **NOTE** - Single string;
+  - **CHORD** - Simply a chord (using US Standard);
+  - **POWERCHORD** - [[Definition of Power Chord|https://en.wikipedia.org/wiki/Power_chord]];
+  - **STRUMMING** - [[Definition of Strumming|https://en.wikipedia.org/wiki/Strum]]
+  - **SLIDEUP** - [[Definition of Slide Up|https://en.wikipedia.org/wiki/Slide_guitar]];
+  - **SLIDEDOWN** - [[Definition of Slide Down|https://en.wikipedia.org/wiki/Slide_guitar]]; 
+  - **HAMMER** - [[Definition of Hammer-On|https://en.wikipedia.org/wiki/Hammer-on]];
+  - **PULLOFF** - [[Definition of Pull-Off|https://en.wikipedia.org/wiki/Pull-off]];
+  - **PAUSE_G** - Adds a graphical pause (not incrementing the beats count);
+  - **NEWLINE** - Produces a line break.
 
 ## BNF Grammar
 
