@@ -39,4 +39,5 @@ SOUND -> PULLOFF<br>
 SOUND -> PAUSE<br>
 SOUND -> PAUSE_G<br>
 SOUND -> NEWLINE<br>
+<br>
 ---
