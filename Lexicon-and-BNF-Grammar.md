@@ -34,7 +34,7 @@ Our grammar is defined by:
 | TITLE | -> | BAR |
 | AUTHOR | -> | BAR |
 | BAR | -> | SOUND |
-| SOUND | -> | SOUND |
+| SOUND | -> | SOUND* |
 | SOUND | -> | NOTE |
 | SOUND | -> | CHORD |
 | SOUND | -> | POWERCHORD |
