@@ -13,6 +13,3 @@ Contributors:
 [[Daniel Rinaldi|https://github.com/ciufflegend]]<br>
 [[Umberto Paramento|https://github.com/khaeroup]]<br>
 [[Andrea Previtali|https://github.com/prevolo]]<br>
-
-***
-
