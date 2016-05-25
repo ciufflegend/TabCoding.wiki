@@ -1,3 +1,9 @@
+Navigate this page:
+- [Grammar]
+- [BNF Grammar]
+
+---
+
 ## Grammar
 
 Our grammar is defined by:
