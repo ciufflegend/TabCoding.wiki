@@ -1,6 +1,6 @@
 Navigate this page:
-- [Grammar]
-- [BNF Grammar]
+- [Grammar](#Grammar)
+- [BNF Grammar](#BNF Grammar)
 
 ---
 
