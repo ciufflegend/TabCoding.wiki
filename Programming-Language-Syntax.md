@@ -1,4 +1,4 @@
-# Syntax of code
+#Programming Language Syntax
 The syntax used to program in TabCoding is the following:
 
 |COMMAND|DESCRIPTION|
