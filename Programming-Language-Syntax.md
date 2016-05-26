@@ -1,4 +1,10 @@
 #Programming Language Syntax and Semantics
+
+Navigate this page:<br>
+- [Syntax](https://github.com/ciufflegend/TabCoding/wiki/Programming-Language-Syntax#syntax)<br>
+- [Semantics](https://github.com/ciufflegend/TabCoding/wiki/Programming-Language-Syntax#semantics)
+
+
 ##Syntax
 
 The syntax used to program in TabCoding is the following:
