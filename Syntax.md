@@ -1,10 +1,10 @@
 # Syntax of code
 The syntax used to program in TabCoding are the following:
 
-**START()** : It must be the first line of codde, it initialize the parsing method.<br>
-**Title([name])**: Write in the output the title of the song.<br>
-**AUTHOR([name])**: Write in the output the name of the author.<br>
-**BAR([x]/[y])**: Set the beats as x/y.<br>
+**START()** : It must be the first line of code, it initializes the parsing method.<br>
+**Title([name])**: Write in the output file the title of the song.<br>
+**AUTHOR([name])**: Write in the output file the name of the author.<br>
+**BAR([x]/[y])**: Set the beats as [x]/[y].<br>
 **NEWLINE()**: Create a new line in the ouptut text.<br>
 **NOTE([c],[t])**: Put on the tab the note on the [c]th string at the [t]th fret.<br>
 **CHORD([c])**: Put on the tab the standard chord [c]. Chord are defined using the US standard (from A to G).<br>
