@@ -3,20 +3,20 @@ The syntax used to program in TabCoding is the following:
 
 |COMMAND|DESCRIPTION|
 |----|----|
-|**START()**|It must be the first line of code, it initializes the parsing method|
-|**Title([name])**|Write in the output file the title of the song|
-|**AUTHOR([name])**|Write in the output file the name of the author|
-|**BAR([x]/[y])**|Set the beats as [x]/[y]|
-|**NEWLINE()**|Create a new line in the ouptut text|
-|**NOTE([c],[t])**|Put on the tab the note on the [c]th string at the [t]th fret|
-|**CHORD([c])**|Put on the tab the standard chord [c]. Chord are defined using the US standard (from A to G)|
-|**POWERCHORD([c],[t])**|Put on the tab the powerchord using as main note the [t]th fret on the [c]th string|
-|**STRUMMING([a],[b],[c],[d],[e],[f])**|Starting from the first string put on the tab an ad-hoc chord|
-|**SLIDEUP([c],[t1],[t2])**|Put on the tab a slide up on the [c]th string starting from the [t1]th fret to the [t2] fret|
-|**SLIDEDOWN([c],[t1],[t2])**|Like slideup, but down =D|
-|**HAMMER([c],[t1],[t2])**|Put on the tab a hammer-on on the [c]th string starting from the [t1]th fret to the [t2] fret|
-|**PULLOFF([c],[t1],[t2])**|Put on the tab a pull-off on the [c]th string starting from the [t1]th fret to the [t2] fret|
-|**PAUSE()**|LET IT GO! Write a pause on the tab and the beats go on of [y]/2|
-|**PAUSE_G()**|Graphic Pause, it only write a pause on the tab, take your time here, the beats are not increased|
+|**START()**|It must always be the first line of code|
+|**TITLE(_name_)**|Writes in the output file the title of the song using _name_|
+|**AUTHOR(_name_)**|Writes in the output file the name of the author using _name_|
+|**BAR(_x_/_y_)**|Sets the beats as _x/y_. Obviously _x_ and _y_ must be integers between 1 and 4|
+|**NEWLINE()**|Creates a new line in the ouptut text|
+|**NOTE(_t_,_f_)**|Puts on the tab the note on the _t_ th string at the _f_ th fret|
+|**CHORD(_c_)**|Puts on the tab the standard chord _c_. Chords are defined using the US standard (A to G)|
+|**POWERCHORD(_t_,_f_)**|Puts on the tab the powerchord using as main note the _f_ th fret on the _t_ th string|
+|**STRUMMING(_a_,_b_,_c_,_d_,_e_,_f_)**|Starting from the first string puts on the tab a custom chord|
+|**SLIDEUP(_c_,_f1_,_f2_)**|Puts on the tab a slide up on the _c_ th string starting from the _f1_ th fret to the _f2_ th fret|
+|**SLIDEDOWN(_c_,_f1_,_f2_)**|Like slideup, but down =D|
+|**HAMMER(_c_,_f1_,_f2_)**|Puts on the tab a hammer-on on the _c_ th string starting from the _f1_ th fret to the _f2_ th fret|
+|**PULLOFF(_c_,_f1_,_f2_)**|Puts on the tab a pull-off on the _c_ th string starting from the _f1_ th fret to the _f2_ th fret|
+|**PAUSE()**|Writes a pause on the tab and the beats go on of _y_/2|
+|**PAUSE_G()**|Graphic Pause, it only writes a pause on the tab, take your time here, the beats are not increased|
 
 
