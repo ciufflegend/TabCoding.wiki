@@ -12,5 +12,5 @@ In order to check your java version, run ```java -version``` in your OS Terminal
 
 Now the compiler will ask for the input file, since the path is relative, simply insert the input file name (i.e. foo.txt). The next passage will ask for the output file name (which will be created in the same folder as the TabCoding.jar) (i.e. bar.txt).
 
-If you open bar.txt you will find your tabs!
+If you open bar.txt you will find your tabs!<br>
 Good luck playing your favourite songs!
