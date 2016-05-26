@@ -1,6 +1,6 @@
 Here it ia an example of a standard input file:
 
-input.txt
+**input.txt**
 ```
 START
 
@@ -100,9 +100,9 @@ NOTE(3,2)
 NOTE(5,2)
 NOTE(3,2)
 ```
-And so here it is the output:
+And here's the output file:
 
-output.txt
+**output.txt**
 ```
 SUMMER_OF_SIXTYNINE
 BRYAN_ADAMS
