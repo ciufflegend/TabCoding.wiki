@@ -13,7 +13,7 @@ Our grammar is defined by:
 - **AUTHOR** - Author of the song (field not mandatory);
 - **BAR** - Beat expressed in quarters (x/4);
 -  **SOUND** - Every possible sound that defines a song, can by any of the following:
-  - **NOTE** - Single string;
+  - **NOTE** - Single note;
   - **CHORD** - Simply a chord (using US Standard);
   - **POWERCHORD** - [[Definition of Power Chord|https://en.wikipedia.org/wiki/Power_chord]];
   - **STRUMMING** - [[Definition of Strumming|https://en.wikipedia.org/wiki/Strum]];
