@@ -38,7 +38,8 @@ The terminal symbols we'll use are: <br>
 - Characters from 'A' to 'F' for defining notes;
 - Words _pause_ and _pause_g_ for defining the normal pause and the graphical pause;
 - Word _newline_ in order to start a new line;
-- All the words from the dictionary for defining Author and title of the song.
+- All the words from the dictionary for defining Author and title of the song;
+- Some useful symbols suchs as '(' ')' ','.
 
 
 ## BNF Grammar
