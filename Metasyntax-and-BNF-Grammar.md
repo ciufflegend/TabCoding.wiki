@@ -18,14 +18,14 @@ A metasyntax is defined by [nonterminal symbols](#nonterminal-symbols) and [term
 - **BAR** - Beat expressed in quarters (x/4);
 -  **SOUND** - Every possible sound that defines a song, can by any of the following:
   - **NOTE** - Single note;
-  - **CHORD** - Simply a chord (using US Standard);
+  - **CHORD** - Simply a chord;
   - **POWERCHORD** - [[Definition of Power Chord|https://en.wikipedia.org/wiki/Power_chord]];
   - **STRUMMING** - [[Definition of Strumming|https://en.wikipedia.org/wiki/Strum]];
   - **SLIDEUP** - [[Definition of Slide Up|https://en.wikipedia.org/wiki/Slide_guitar]];
   - **SLIDEDOWN** - [[Definition of Slide Down|https://en.wikipedia.org/wiki/Slide_guitar]]; 
   - **HAMMER** - [[Definition of Hammer-On|https://en.wikipedia.org/wiki/Hammer-on]];
   - **PULLOFF** - [[Definition of Pull-Off|https://en.wikipedia.org/wiki/Pull-off]];
-  - **PAUSE_G** - Adds a graphical pause (not incrementing the beats count);
+  - **PAUSE_G** - A graphical pause;
   - **NEWLINE** - Produces a line break.
 
 ### Terminal Symbols
