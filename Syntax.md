@@ -1,5 +1,5 @@
 # Syntax of code
-The syntax used to program in TabCoding are the following:
+The syntax used to program in TabCoding is the following:
 
 **START()** : It must be the first line of code, it initializes the parsing method.<br>
 **Title([name])**: Write in the output file the title of the song.<br>
