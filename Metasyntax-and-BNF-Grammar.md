@@ -35,7 +35,7 @@ The terminal symbols we'll use are: <br>
 - Numbers from 1 to 4 for defining the beat;
 - Numbers from 1 to 24 for defining the frets;
 - Numbers from 1 to 6 for defining strings;
-- Characters from 'A' to 'F' for defining notes;
+- Characters from 'A' to 'G' for defining notes;
 - Words _pause_ and _pause_g_ for defining the normal pause and the graphical pause;
 - Word _newline_ in order to start a new line;
 - All the words from the dictionary for defining Author and title of the song;
@@ -78,7 +78,7 @@ The terminal symbols we'll use are: <br>
 | A (beAt) | → | 1..4 |
 | F (Fret) | → | 1..24 |
 | T (sTring)| → | 1..6 |
-| C (Chord)| → | 'A'..'F' |
+| C (Chord)| → | 'A'..'G' |
 | WORD | → | _All the vocabulary_ |
 
 ---
