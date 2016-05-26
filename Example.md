@@ -1,5 +1,6 @@
 Here it ia an example of a standard input file:
 
+input.txt
 ```
 START
 
@@ -100,6 +101,8 @@ NOTE(5,2)
 NOTE(3,2)
 ```
 And so here it is the output:
+
+output.txt
 ```
 SUMMER_OF_SIXTYNINE
 BRYAN_ADAMS
