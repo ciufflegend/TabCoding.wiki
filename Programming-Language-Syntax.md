@@ -19,7 +19,7 @@ The syntax used to program in TabCoding is the following:
 |**NOTE(_t_,_f_)**|Puts on the tab the note on the _t_ th string at the _f_ th fret|
 |**CHORD(_c_)**|Puts on the tab the standard chord _c_. Chords are defined using the US standard (A to G)|
 |**POWERCHORD(_t_,_f_)**|Puts on the tab the powerchord using as main note the _f_ th fret on the _t_ th string|
-|**STRUMMING(_f_,_f_,_f_,_f_,_f_,_f_)**|Starting from the first string puts on the tab a custom chord.|
+|**STRUMMING(_f1_,_f2_,_f3_,_f4_,_f5_,_f6_)**|Starting from the first string puts on the tab a custom chord.|
 |**SLIDEUP(_t_,_f1_,_f2_)**|Puts on the tab a slide up on the _c_ th string starting from the _f1_ th fret to the _f2_ th fret|
 |**SLIDEDOWN(_t_,_f1_,_f2_)**|Like slideup, but down =D|
 |**HAMMER(_t_,_f1_,_f2_)**|Puts on the tab a hammer-on on the _c_ th string starting from the _f1_ th fret to the _f2_ th fret|
