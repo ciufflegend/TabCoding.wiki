@@ -27,7 +27,7 @@ The syntax used to program in TabCoding is the following:
 |**PAUSE()**|Writes a pause on the tab and the beats go on of _y_/2|
 |**PAUSE_G()**|Graphic Pause, it only writes a pause on the tab, take your time here, the beats are not increased|
 
-**Please note that whenever a number greater than 9 is needed, the specific command must be executed twice (i.e. to obtain a strumming on the 15th fret, the necessary code is STRUMMING(1,1,1,1,1,1) STRUMMING(5,5,5,5,5,5)).**
+**Please note that whenever a number greater than 9 is needed, the specific command must be executed twice (i.e. to obtain a strumming on the 15th frets, the necessary code is STRUMMING(1,1,1,1,1,1) STRUMMING(5,5,5,5,5,5)).**
 
 
 
