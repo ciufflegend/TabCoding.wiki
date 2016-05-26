@@ -15,6 +15,6 @@ The syntax used to program in TabCoding is the following:
 **HAMMER([c],[t1],[t2])**: Put on the tab a hammer-on on the [c]th string starting from the [t1]th fret to the [t2] fret.<br>
 **PULLOFF([c],[t1],[t2])**: Put on the tab a pull-off on the [c]th string starting from the [t1]th fret to the [t2] fret.<br>
 **PAUSE()**: LET IT GO! Write a pause on the tab and the beats go on of [y]/2.<br>
-**PAUSE_G()**: Graphic Pause, in only write a pause on the tab, take your time here.
+**PAUSE_G()**: Graphic Pause, it only write a pause on the tab, take your time here, the beats are not increased.
 
 
