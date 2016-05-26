@@ -8,7 +8,7 @@ Navigate this page:
 
 ## Metasyntax
 
-A metasyntax is defined by [nonterminal symbols](#nonterminal-symbols), [terminal symbols](#terminal-symbols) and metasymbols (which we won't cover since these are a common element to every grammar).
+A metasyntax is defined by [nonterminal symbols](#nonterminal-symbols) and [terminal symbols](#terminal-symbols).
 
 ###  Nonterminal Symbols
 
