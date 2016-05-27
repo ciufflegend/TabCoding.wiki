@@ -3,3 +3,4 @@
 [[Programming Language Syntax|https://github.com/ciufflegend/TabCoding/wiki/Programming-Language-Syntax]]<br><br>
 [[How to use TabCoding|https://github.com/ciufflegend/TabCoding/wiki/How-to-use-TabCoding]]<br>
 [[Example|https://github.com/ciufflegend/TabCoding/wiki/Example]]<br>
+[[New Example |https://github.com/ciufflegend/TabCoding/wiki/New-Example]]<br>
